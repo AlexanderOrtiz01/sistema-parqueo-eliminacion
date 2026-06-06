@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eliminación de cuenta - Sistema de Parqueo</title>
+  <style>
+    :root { --teal: #0d8a8a; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #1a1a1a; line-height: 1.6; margin: 0;
+      background: #f5f7f7;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { background: var(--teal); color: #fff; padding: 28px 20px; text-align: center; }
+    header h1 { margin: 0; font-size: 22px; }
+    header p { margin: 6px 0 0; opacity: .9; font-size: 14px; }
+    h2 { color: var(--teal); margin-top: 32px; font-size: 19px; }
+    .card { background: #fff; border-radius: 12px; padding: 20px 24px; box-shadow: 0 1px 4px rgba(0,0,0,.08); margin-top: 16px; }
+    ol, ul { padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    .email { font-weight: bold; color: var(--teal); }
+    table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #eee; font-size: 14px; }
+    th { background: #f0f5f5; }
+    footer { text-align: center; color: #888; font-size: 13px; margin-top: 40px; }
+    .badge { display:inline-block; background:#e6f4f4; color:var(--teal); padding:2px 10px; border-radius:20px; font-size:12px; font-weight:600;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sistema de Parqueo</h1>
+    <p>Solicitud de eliminación de cuenta y datos</p>
+  </header>
+
+  <div class="wrap">
+    <div class="card">
+      <span class="badge">App: Sistema de Parqueo</span>
+      <p>
+        Esta página explica cómo los usuarios de la aplicación
+        <strong>Sistema de Parqueo</strong> (paquete
+        <code>com.erasetattoo.parking</code>) pueden solicitar la eliminación
+        de su cuenta y de los datos asociados.
+      </p>
+    </div>
+
+    <h2>Cómo eliminar tu cuenta</h2>
+    <div class="card">
+      <p><strong>Opción 1 — Desde la aplicación:</strong></p>
+      <ol>
+        <li>Abre <strong>Sistema de Parqueo</strong> e inicia sesión.</li>
+        <li>Ve a <strong>Perfil</strong> → <strong>Información personal</strong>.</li>
+        <li>Pulsa <strong>Eliminar cuenta</strong> y confirma.</li>
+      </ol>
+      <p><strong>Opción 2 — Por correo electrónico:</strong></p>
+      <ol>
+        <li>Escribe a <span class="email">sistema.parqueo.sv@gmail.com</span>
+            desde el correo registrado en tu cuenta.</li>
+        <li>Asunto: <em>"Eliminar mi cuenta - Sistema de Parqueo"</em>.</li>
+        <li>Incluye el correo o número de teléfono con el que te registraste.</li>
+        <li>Procesaremos tu solicitud en un plazo máximo de <strong>30 días</strong>
+            y te confirmaremos por correo.</li>
+      </ol>
+    </div>
+
+    <h2>Qué datos se eliminan</h2>
+    <div class="card">
+      <p>Al eliminar tu cuenta se borran de forma permanente:</p>
+      <ul>
+        <li>Tu nombre, correo electrónico y número de teléfono.</li>
+        <li>Tus credenciales de autenticación (Firebase Authentication).</li>
+        <li>Tus parqueos, registros de empleados y datos de perfil.</li>
+        <li>Tu historial de uso dentro de la app.</li>
+      </ul>
+
+      <h2 style="margin-top:18px;">Qué datos se conservan (y por cuánto tiempo)</h2>
+      <table>
+        <tr><th>Dato</th><th>Motivo</th><th>Plazo</th></tr>
+        <tr>
+          <td>Registros de pagos / facturación</td>
+          <td>Obligación legal y contable</td>
+          <td>Según ley fiscal aplicable</td>
+        </tr>
+      </table>
+      <p style="font-size:13px;color:#666;margin-top:12px;">
+        Estos registros se conservan de forma anónima o seudonimizada cuando
+        es posible, y se eliminan al vencer el plazo legal.
+      </p>
+    </div>
+
+    <footer>
+      <p>Sistema de Parqueo · Contacto:
+         <span class="email">sistema.parqueo.sv@gmail.com</span></p>
+      <p>Última actualización: junio de 2026</p>
+    </footer>
+  </div>
+</body>
+</html>
